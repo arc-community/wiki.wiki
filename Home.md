@@ -17,4 +17,4 @@ if so inclined, you can take a look at our [Charter and scope](Charter-and-scope
 
 # Glossary
 
-* `DSL` = a Domain Specific Language. https://en.wikipedia.org/wiki/Domain-specific_language
+* `DSL` = a Domain Specific Language. see [Wikipedia article](https://en.wikipedia.org/wiki/Domain-specific_language)
