@@ -2,6 +2,8 @@
 
 Start here: the [original paper `On the Measure of Intelligence` by Francois Chollet](https://arxiv.org/pdf/1911.01547.pdf)
 
+Try some riddles of the ARC challenge in your browser: [The ARC Game](https://volotat.github.io/ARC-Game/)
+
 Then make sure to see the [glossary](#Glossary)
 
 if so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope)
