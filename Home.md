@@ -22,6 +22,7 @@ if so inclined, you can take a look at our [Charter and Scope](Charter-and-scope
 * Build a synthetic training data set generator. Include handmade examples of **all** of the "prior knowledge" fundamentals proposed by the original paper. Include procedural generation of new pattern generation programs.
 
 # Glossary
+## General
 
 * `DSL` = a Domain Specific Language. see [Wikipedia article](https://en.wikipedia.org/wiki/Domain-specific_language)
 * `Riddle` -- a grouping of panels, where a few of them contain a challenge and an answer,  one has a challenge with no answer. The objective is to provide the answer. The pattern or rule to generate the answer. 
@@ -31,14 +32,15 @@ if so inclined, you can take a look at our [Charter and Scope](Charter-and-scope
 ## Anatomy of the dataset
 
 We can distinguish the following items of interest:
-* Riddle - contains at least two challenges with answers ('training examples') and at least one challenge with no answer; the challenges and answers in the riddle share a common (generating) `function`. 
-* unique clue, repeated clue -- an observable effect of the function being executed on the input
-* Function, Generating - the function that generates the content of the input panel. Can take zero or more input parameters from a well-defined set of primitives (e.g. bool, int, e.t.c.); which can be random or ordered across the examples; generates pixels for the input panel.
-* Function, Processing - the generating function that transforms the contents of the `input panel` to the `output panel`. Takes no other input apart from the `input panel` - that is, it has no 'hidden parameters'. 
-* Challenge - the content of the `input panel`
-* Panel, input and output - a container for pixels; each panel in the challenge can be of a different size. The content of the input panel may rule over the size of the output panel; if the size of the output panel is given, that may rule over the content of the output panel. 
-* Op - primitive operation; `functions` are composed from `ops`
-* Colour - the value of the pixel in the panel
-* Pixel - element of the panel, can take one of the legal colours.
-* Clue - observable effect of the processing function. 
+* `riddle` - contains at least two challenges with answers ('training examples') and at least one challenge with no answer; the challenges and answers in the riddle share a common (generating) `function`. 
+* `unique clue`, `repeated clue` -- an observable effect of the function being executed on the input
+* `function, generating` - the function that generates the content of the input panel. Can take zero or more input parameters from a well-defined set of primitives (e.g. bool, int, e.t.c.); which can be random or ordered across the examples; generates pixels for the input panel.
+* `function, processing` - the generating function that transforms the contents of the `input panel` to the `output panel`. Takes no other input apart from the `input panel` - that is, it has no 'hidden parameters'. 
+* `challenge` - the content of the `input panel`. It is a challenge in a cryptographic sense of "challenge-response".
+* `response` - the content of the `output panel`
+* `panel`, `input panel` and `output panel` - a container for pixels; each panel in the challenge can be of a different size. The content of the input panel may rule over the size of the output panel; if the size of the output panel is given, that may rule over the content of the output panel. 
+* `op`, `ops` - primitive operation; `functions` are composed from `ops`
+* `colour` - the value of the pixel in the panel
+* `pixel` - element of the panel, can take one of the legal colours.
+* `clue` - observable effect of the processing function. 
 
