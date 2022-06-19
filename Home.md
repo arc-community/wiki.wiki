@@ -10,6 +10,12 @@ if so inclined, you can take a look at our [Charter and Scope](Charter-and-scope
 
 # Concepts and Ideas
 
+## Observations
+
+* The **test set** likely contains concepts, and requires `ops` not needed for the `training set`
+* For each `riddle`, for each input/output panel, for each rule, the clues that are an effect of a given rule can be present multiple times. In other words, a given feature of the function can generate multiple observable, coherent clues.
+* The content of the input panel is not fully random, but rather, comes from a generating function. The generating function generates content that is compatible with the processing function. 
+
 ## Approaches
 
 * Build a DSL and use AlphaGo/AlphaZero like tree search
@@ -18,3 +24,22 @@ if so inclined, you can take a look at our [Charter and Scope](Charter-and-scope
 # Glossary
 
 * `DSL` = a Domain Specific Language. see [Wikipedia article](https://en.wikipedia.org/wiki/Domain-specific_language)
+* `Riddle` -- a grouping of panels, where a few of them contain a challenge and an answer,  one has a challenge with no answer. The objective is to provide the answer. The pattern or rule to generate the answer. 
+* `Training set` -- publicly available set of `riddles`
+* `Hidden set` -- the set of riddles that is not publicly available, but a solution can be tested against it by submitting an executable code to `Kaggle`
+
+## Anatomy of the dataset
+
+We can distinguish the following items of interest:
+* Riddle - contains at least two challenges with answers ('training examples') and at least one challenge with no answer; the challenges and answers in the riddle share a common (generating) `function`. 
+* unique clue, repeated clue -- an observable effect of the function being executed on the input
+* Function, Generating - the function that generates the content of the input panel. Can take zero or more input parameters from a well-defined set of primitives (e.g. bool, int, e.t.c.); which can be random or ordered across the examples; generates pixels for the input panel.
+* Function, Processing - the generating function that transforms the contents of the `input panel` to the `output panel`. Takes no other input apart from the `input panel` - that is, it has no 'hidden parameters'. 
+* Challenge - the content of the `input panel`
+* Panel, input and output - a container for pixels; each panel in the challenge can be of a different size. The content of the input panel may rule over the size of the output panel; if the size of the output panel is given, that may rule over the content of the output panel. 
+* Pattern - 
+* Op - primitive operation; `functions` are composed from `ops`
+* Colour - the value of the pixel in the panel
+* Pixel - element of the panel, can take one of the legal colours.
+* Clue - observable effect of the processing function. 
+
