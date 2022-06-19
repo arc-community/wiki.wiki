@@ -1,5 +1,3 @@
-Welcome to the ARC community wiki
-
 # Key links
 
 
