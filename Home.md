@@ -37,7 +37,6 @@ We can distinguish the following items of interest:
 * Function, Processing - the generating function that transforms the contents of the `input panel` to the `output panel`. Takes no other input apart from the `input panel` - that is, it has no 'hidden parameters'. 
 * Challenge - the content of the `input panel`
 * Panel, input and output - a container for pixels; each panel in the challenge can be of a different size. The content of the input panel may rule over the size of the output panel; if the size of the output panel is given, that may rule over the content of the output panel. 
-* Pattern - 
 * Op - primitive operation; `functions` are composed from `ops`
 * Colour - the value of the pixel in the panel
 * Pixel - element of the panel, can take one of the legal colours.
