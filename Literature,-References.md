@@ -18,6 +18,8 @@
 
 * [Neural Abstract Reasoner](https://arxiv.org/abs/2011.09860)
 
+* [Solving Abstract Reasoning Tasks with Grammatical Evolution](https://www.semanticscholar.org/paper/Solving-Abstract-Reasoning-Tasks-with-Grammatical-Fischer-Jakobs/f988edb67d5d7316367e7a2a23a89cb3609dacae)
+
 ### Potentially Relevant Papers
 * [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
 
