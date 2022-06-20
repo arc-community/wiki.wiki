@@ -22,7 +22,9 @@
 * [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
 
 ## Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
-[Leaderboard](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/leaderboard)
+
+* [Leaderboard](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/leaderboard)
+* [Notebook with visualizations of all training and test examples](https://www.kaggle.com/code/lopuhin/check-all-train-and-test-examples/notebook)
 
 * **1st place**: icecuber, Code: [datasets/icecuber/arc-solution-source-files](https://www.kaggle.com/datasets/icecuber/arc-solution-source-files), 
 Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/512959a7214eb7142283f481bac7363b
