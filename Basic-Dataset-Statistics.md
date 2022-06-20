@@ -8,8 +8,6 @@ Number of training examples: 1301; (w/ test: 1717)
 Number of riddles with multiple tests: 14
 
 Train examples per riddle (bincount):
- 0:      0 (0.00%)
- 1:      0 (0.00%)
  2:     57 (14.25%)
  3:    236 (59.00%)
  4:     78 (19.50%)
@@ -17,7 +15,6 @@ Train examples per riddle (bincount):
  6:      5 (1.25%)
  7:      3 (0.75%)
  8:      2 (0.50%)
- 9:      0 (0.00%)
 10:      1 (0.25%)
 
 Input color distribution (bincount):
@@ -45,7 +42,6 @@ Output color distribution (bincount):
  9:   1419 (1.03%)
 
 Unique colors per input (bincount):
- 0:      0 (0.00%)
  1:     11 (0.85%)
  2:    415 (31.90%)
  3:    402 (30.90%)
@@ -58,7 +54,6 @@ Unique colors per input (bincount):
 10:     20 (1.54%)
 
 Unique colors per output (bincount):
- 0:      0 (0.00%)
  1:     54 (4.15%)
  2:    361 (27.75%)
  3:    436 (33.51%)
@@ -110,8 +105,6 @@ Number of training examples: 1363; (w/ test: 1782)
 Number of riddles with multiple tests: 19
 
 Train examples per riddle (bincount):
- 0:      0 (0.00%)
- 1:      0 (0.00%)
  2:     45 (11.25%)
  3:    217 (54.25%)
  4:     90 (22.50%)
@@ -144,7 +137,6 @@ Output color distribution (bincount):
  9:   2988 (1.25%)
 
 Unique colors per input (bincount):
- 0:      0 (0.00%)
  1:      8 (0.59%)
  2:    333 (24.43%)
  3:    342 (25.09%)
@@ -157,7 +149,6 @@ Unique colors per input (bincount):
 10:     33 (2.42%)
 
 Unique colors per output (bincount):
- 0:      0 (0.00%)
  1:     26 (1.91%)
  2:    269 (19.74%)
  3:    370 (27.15%)
