@@ -12,6 +12,9 @@
 
 * "Dreaming with ARC" (NeurIPS 2020 Poster), https://openreview.net/forum?id=-gjy2V1ko6t
 
+* "Object-centric Compositional Imagination for Visual Abstract Reasoning" https://openreview.net/forum?id=rCzfIruU5x5
+
+
 ### Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
 [Leaderboard](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/leaderboard)
 
@@ -19,3 +22,6 @@
 Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/512959a7214eb7142283f481bac7363b
 
 * **2nd place**: Alejandro & Roderic & Yuji; Code: [alejandrodemiquel/ARC_Kaggle](https://github.com/alejandrodemiquel/ARC_Kaggle); blog post: [Finishing 2nd in Kaggle's Abstraction and Reasoning Challenge](https://blog.jovian.ai/finishing-2nd-in-kaggles-abstraction-and-reasoning-challenge-24e59c07b50a)
+
+### Other Resources
+* Video (~40min) about the ARC challenge by Siraj Raval: [The Hardest Kaggle Challenge](https://youtu.be/K5KDZLHsr1o)
