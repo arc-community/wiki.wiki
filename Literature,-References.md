@@ -20,6 +20,8 @@
 
 * [Solving Abstract Reasoning Tasks with Grammatical Evolution](https://www.semanticscholar.org/paper/Solving-Abstract-Reasoning-Tasks-with-Grammatical-Fischer-Jakobs/f988edb67d5d7316367e7a2a23a89cb3609dacae)
 
+* [LARC: Language annotated Abstraction and Reasoning Corpus](https://escholarship.org/uc/item/3r6807ct), code: [samacqua/LARC](https://github.com/samacqua/LARC)
+
 ### Potentially Relevant Papers
 * [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
 
