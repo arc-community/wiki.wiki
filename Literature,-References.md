@@ -1,3 +1,5 @@
+## Papers
+
 * "Neural-guided, Bidirectional Program Search for Abstraction and Reasoning" https://arxiv.org/abs/2110.11536
 
 * "Fast and flexible: Human program induction in abstract reasoning tasks" https://arxiv.org/abs/2103.05823
@@ -7,3 +9,13 @@
 * "First Steps of an Approach to the ARC Challenge based on Descriptive Grid Models and the Minimum Description Length Principle" https://arxiv.org/abs/2112.00848
 
 * "A Neurosymbolic Approach to Abstraction and Reasoning" (S. Alford's master thesis, 2021) https://dspace.mit.edu/bitstream/handle/1721.1/139305/Alford-salford-meng-eecs-2021-thesis.pdf?sequence=1&isAllowed=y
+
+* "Dreaming with ARC" (NeurIPS 2020 Poster), https://openreview.net/forum?id=-gjy2V1ko6t
+
+### Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
+[Leaderboard](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/leaderboard)
+
+* **1st place**: icecuber, Code: [datasets/icecuber/arc-solution-source-files](https://www.kaggle.com/datasets/icecuber/arc-solution-source-files), 
+Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/512959a7214eb7142283f481bac7363b
+
+* **2nd place**: Alejandro & Roderic & Yuji; Code: [alejandrodemiquel/ARC_Kaggle](https://github.com/alejandrodemiquel/ARC_Kaggle); blog post: [Finishing 2nd in Kaggle's Abstraction and Reasoning Challenge](https://blog.jovian.ai/finishing-2nd-in-kaggles-abstraction-and-reasoning-challenge-24e59c07b50a)
