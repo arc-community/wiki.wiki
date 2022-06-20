@@ -16,8 +16,12 @@
 
 * [Object-centric Compositional Imagination for Visual Abstract Reasoning](https://openreview.net/forum?id=rCzfIruU5x5)
 
+* [Neural Abstract Reasoner](https://arxiv.org/abs/2011.09860)
 
-### Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
+### Potentially Relevant Papers
+* [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
+
+## Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
 [Leaderboard](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/leaderboard)
 
 * **1st place**: icecuber, Code: [datasets/icecuber/arc-solution-source-files](https://www.kaggle.com/datasets/icecuber/arc-solution-source-files), 
@@ -25,5 +29,5 @@ Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/51
 
 * **2nd place**: Alejandro & Roderic & Yuji; Code: [alejandrodemiquel/ARC_Kaggle](https://github.com/alejandrodemiquel/ARC_Kaggle); blog post: [Finishing 2nd in Kaggle's Abstraction and Reasoning Challenge](https://blog.jovian.ai/finishing-2nd-in-kaggles-abstraction-and-reasoning-challenge-24e59c07b50a)
 
-### Other Resources
+## Other Resources
 * Video (~40min) about the ARC challenge by Siraj Raval: [The Hardest Kaggle Challenge](https://youtu.be/K5KDZLHsr1o)
