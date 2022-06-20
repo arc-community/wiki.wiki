@@ -22,6 +22,8 @@
 
 * [LARC: Language annotated Abstraction and Reasoning Corpus](https://escholarship.org/uc/item/3r6807ct), code: [samacqua/LARC](https://github.com/samacqua/LARC)
 
+* [Communicating Natural Programs to Humans and Machines](https://arxiv.org/abs/2106.07824)
+
 ### Potentially Relevant Papers
 * [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
 
