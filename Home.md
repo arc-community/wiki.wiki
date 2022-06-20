@@ -14,9 +14,9 @@ if so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope
 
 ## Observations
 
-* The **test set** likely contains concepts, and requires `ops` not needed for the `training set`
+* The **test set** likely contains concepts, and requires `ops` that are not needed for the `training set`
 * For each `riddle`, for each input/output panel, for each rule, the clues that are an effect of a given rule can be present multiple times. In other words, a given feature of the function can generate multiple observable, coherent clues.
-* The content of the input panel is not fully random, but rather, comes from a generating function. The generating function generates content that is compatible with the processing function. 
+* The content of the input panel is not fully random, but rather, comes from a `generating function`. The generating function only ever generates content that is compatible with the `processing function` that we are looking for. This means that we can attempt to recover the `generating function` from the input panels alone, and when that is done, this might help in finding the `processing function`
 
 ## Approaches
 
