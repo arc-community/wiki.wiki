@@ -1,18 +1,20 @@
 ## Papers
 
-* "Neural-guided, Bidirectional Program Search for Abstraction and Reasoning" https://arxiv.org/abs/2110.11536
+* [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547)
 
-* "Fast and flexible: Human program induction in abstract reasoning tasks" https://arxiv.org/abs/2103.05823
+* [Neural-guided, Bidirectional Program Search for Abstraction and Reasoning](https://arxiv.org/abs/2110.11536)
 
-* "Abstraction and Analogy-Making in Artificial Intelligence" https://arxiv.org/abs/2102.10717
+* [Fast and flexible: Human program induction in abstract reasoning tasks](https://arxiv.org/abs/2103.05823)
 
-* "First Steps of an Approach to the ARC Challenge based on Descriptive Grid Models and the Minimum Description Length Principle" https://arxiv.org/abs/2112.00848
+* [Abstraction and Analogy-Making in Artificial Intelligence](https://arxiv.org/abs/2102.10717)
 
-* "A Neurosymbolic Approach to Abstraction and Reasoning" (S. Alford's master thesis, 2021) https://dspace.mit.edu/bitstream/handle/1721.1/139305/Alford-salford-meng-eecs-2021-thesis.pdf?sequence=1&isAllowed=y
+* [First Steps of an Approach to the ARC Challenge based on Descriptive Grid Models and the Minimum Description Length Principle](https://arxiv.org/abs/2112.00848)
 
-* "Dreaming with ARC" (NeurIPS 2020 Poster), https://openreview.net/forum?id=-gjy2V1ko6t
+* [A Neurosymbolic Approach to Abstraction and Reasoning](https://dspace.mit.edu/bitstream/handle/1721.1/139305/Alford-salford-meng-eecs-2021-thesis.pdf?sequence=1&isAllowed=y) (S. Alford's master thesis, 2021)
 
-* "Object-centric Compositional Imagination for Visual Abstract Reasoning" https://openreview.net/forum?id=rCzfIruU5x5
+* [Dreaming with ARC](https://openreview.net/forum?id=-gjy2V1ko6t) (NeurIPS 2020 Poster)
+
+* [Object-centric Compositional Imagination for Visual Abstract Reasoning](https://openreview.net/forum?id=rCzfIruU5x5)
 
 
 ### Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
