@@ -1,30 +1,34 @@
 ## Papers
 
-* [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), data: [fchollet/ARC](https://github.com/fchollet/ARC)
+### 2019
 
-* [Neural-guided, Bidirectional Program Search for Abstraction and Reasoning](https://arxiv.org/abs/2110.11536)
+* Nov | [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), data: [fchollet/ARC](https://github.com/fchollet/ARC)
 
-* [Fast and flexible: Human program induction in abstract reasoning tasks](https://arxiv.org/abs/2103.05823)
+### 2020
 
-* [Abstraction and Analogy-Making in Artificial Intelligence](https://arxiv.org/abs/2102.10717)
+* Nov | [Neural Abstract Reasoner](https://arxiv.org/abs/2011.09860)
+* Dec | [Dreaming with ARC](https://openreview.net/forum?id=-gjy2V1ko6t) (NeurIPS 2020 Poster)
+* ??? | [Solving Abstract Reasoning Tasks with Grammatical Evolution](https://www.semanticscholar.org/paper/Solving-Abstract-Reasoning-Tasks-with-Grammatical-Fischer-Jakobs/f988edb67d5d7316367e7a2a23a89cb3609dacae)
 
-* [First Steps of an Approach to the ARC Challenge based on Descriptive Grid Models and the Minimum Description Length Principle](https://arxiv.org/abs/2112.00848)
+### 2021
 
-* [A Neurosymbolic Approach to Abstraction and Reasoning](https://dspace.mit.edu/bitstream/handle/1721.1/139305/Alford-salford-meng-eecs-2021-thesis.pdf?sequence=1&isAllowed=y) (S. Alford's master thesis, 2021)
+* Feb | [Abstraction and Analogy-Making in Artificial Intelligence](https://arxiv.org/abs/2102.10717)
+* Mar | [Fast and flexible: Human program induction in abstract reasoning tasks](https://arxiv.org/abs/2103.05823)
+* Apr | [Object-centric Compositional Imagination for Visual Abstract Reasoning](https://openreview.net/forum?id=rCzfIruU5x5)
+* Jun | [A Neurosymbolic Approach to Abstraction and Reasoning](https://dspace.mit.edu/bitstream/handle/1721.1/139305/Alford-salford-meng-eecs-2021-thesis.pdf?sequence=1&isAllowed=y) (S. Alford's master thesis, 2021)
+* Oct | [Neural-guided, Bidirectional Program Search for Abstraction and Reasoning](https://arxiv.org/abs/2110.11536)
+* Dec | [First Steps of an Approach to the ARC Challenge based on Descriptive Grid Models and the Minimum Description Length Principle](https://arxiv.org/abs/2112.00848)
+* Dec | LARC: [Communicating Natural Programs to Humans and Machines](https://arxiv.org/abs/2106.07824), code: [samacqua/LARC](https://github.com/samacqua/LARC)
 
-* [Dreaming with ARC](https://openreview.net/forum?id=-gjy2V1ko6t) (NeurIPS 2020 Poster)
+## Potentially Relevant Papers
 
-* [Object-centric Compositional Imagination for Visual Abstract Reasoning](https://openreview.net/forum?id=rCzfIruU5x5)
+### 2021
 
-* [Neural Abstract Reasoner](https://arxiv.org/abs/2011.09860)
+* Oct | [Learning Graph Cellular Automata](https://arxiv.org/abs/2110.14237)
 
-* [Solving Abstract Reasoning Tasks with Grammatical Evolution](https://www.semanticscholar.org/paper/Solving-Abstract-Reasoning-Tasks-with-Grammatical-Fischer-Jakobs/f988edb67d5d7316367e7a2a23a89cb3609dacae)
+### 2022 
 
-* LARC: [Communicating Natural Programs to Humans and Machines](https://arxiv.org/abs/2106.07824), code: [samacqua/LARC](https://github.com/samacqua/LARC)
-
-### Potentially Relevant Papers
-* [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
-* [Learning Graph Cellular Automata](https://arxiv.org/abs/2110.14237)
+* May | [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
 
 ## Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
 
