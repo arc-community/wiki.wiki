@@ -1,8 +1,8 @@
 # Organisation Charter
 
-in June 2022, the AI research community centred around the Discord server of Yannic Kilcher is looking for a new challenge to tackle. The challenge must be
+in June 2022, the AI research community centred around the Discord server of Yannic Kilcher is looking for a new challenge to tackle. The challenge must:
 
-* Not obviously solved as of 2022
+* be not obviously solved as of 2022
 * provide inspiration for deep musings and discussion
 * provide an opportunity for community building
 
