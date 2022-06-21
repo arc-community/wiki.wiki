@@ -24,6 +24,7 @@
 
 ### Potentially Relevant Papers
 * [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
+* [Learning Graph Cellular Automata](https://arxiv.org/abs/2110.14237)
 
 ## Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
 
