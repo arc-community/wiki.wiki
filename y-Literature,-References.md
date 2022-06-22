@@ -48,6 +48,6 @@ Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/51
 
 ### 2021 
 
-* Feb | Video (~23min) [AI Alignment Problem: Mesa-Optimizers and Inner Alignment](https://www.youtube.com/watch?v=bJLcIBixGj8) by Robert Miles
+* Feb | Video (~23min) [AI Alignment Problem: Mesa-Optimizers and Inner Alignment](https://www.youtube.com/watch?v=bJLcIBixGj8) by Robert Miles -- discussing the paper [Risks from Learned Optimization in Advanced Machine Learning Systems](https://arxiv.org/pdf/1906.01820.pdf)
 
 
