@@ -41,4 +41,13 @@ Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/51
 * **2nd place**: Alejandro & Roderic & Yuji; Code: [alejandrodemiquel/ARC_Kaggle](https://github.com/alejandrodemiquel/ARC_Kaggle); blog post: [Finishing 2nd in Kaggle's Abstraction and Reasoning Challenge](https://blog.jovian.ai/finishing-2nd-in-kaggles-abstraction-and-reasoning-challenge-24e59c07b50a)
 
 ## Other Resources
-* Video (~40min) about the ARC challenge by Siraj Raval: [The Hardest Kaggle Challenge](https://youtu.be/K5KDZLHsr1o)
+
+### 2020
+
+* Mar | Video (~40min) about the ARC challenge [The Hardest Kaggle Challenge](https://youtu.be/K5KDZLHsr1o) by Siraj Raval
+
+### 2021 
+
+* Feb | Video (~23min) [AI Alignment Problem: Mesa-Optimizers and Inner Alignment](https://www.youtube.com/watch?v=bJLcIBixGj8) by Robert Miles
+
+
