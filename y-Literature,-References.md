@@ -5,7 +5,8 @@
 * Nov | [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), data: [fchollet/ARC](https://github.com/fchollet/ARC)
 
 ### 2020
-
+ 
+* Jun | [DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program](https://arxiv.org/abs/2006.08381) code: [ellisk42/ec](https://github.com/ellisk42/ec)
 * Nov | [Neural Abstract Reasoner](https://arxiv.org/abs/2011.09860)
 * Dec | [Dreaming with ARC](https://openreview.net/forum?id=-gjy2V1ko6t) (NeurIPS 2020 Poster)
 * ??? | [Solving Abstract Reasoning Tasks with Grammatical Evolution](https://www.semanticscholar.org/paper/Solving-Abstract-Reasoning-Tasks-with-Grammatical-Fischer-Jakobs/f988edb67d5d7316367e7a2a23a89cb3609dacae)
@@ -34,6 +35,7 @@
 
 * [Leaderboard](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/leaderboard)
 * [Notebook with visualizations of all training and test examples](https://www.kaggle.com/code/lopuhin/check-all-train-and-test-examples/notebook)
+* [The ARC Game](https://volotat.github.io/ARC-Game/)
 
 * **1st place**: icecuber, Code: [datasets/icecuber/arc-solution-source-files](https://www.kaggle.com/datasets/icecuber/arc-solution-source-files), 
 Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/512959a7214eb7142283f481bac7363b
