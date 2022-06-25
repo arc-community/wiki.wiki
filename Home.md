@@ -34,13 +34,16 @@ if so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope
 ## Anatomy of the dataset
 
 We can distinguish the following items of interest:
-* `riddle` - contains at least two challenges with answers ('training examples') and at least one challenge with no answer; the challenges and answers in the riddle share a common (generating) `function`. 
+* `riddle` - contains at least two challenges with answers ('training examples') and at least one challenge with no answer; the challenges and answers in the riddle share a common (generating) `function`
 * `unique clue`, `repeated clue` -- an observable effect of `functions` being executed on the `challenge`; this includes the contents of the `challenge` before it is transformed into the `response`: the content of the `challenge` is not random, but rather, it conform to a structure that guides what the `processing function` is. 
 * `function, generating` - the function that generates the content of the input panel. Can take zero or more input parameters from a well-defined set of primitives (e.g. bool, int, e.t.c.); which can be random or ordered across the examples; generates pixels for the input panel. The parameters of this function are hidden and unique to the `example`, but the function itself is common across `examples`
-* `function, processing` - the generating function that transforms the contents of the `input panel` to the `output panel`. Takes no other input apart from the `input panel` - that is, it has no 'hidden parameters'. 
-* `challenge` - the content of the `input panel`. It is a challenge in a cryptographic sense of "challenge-response".
-* `response` - the content of the `output panel`
-* `panel`, `input panel` and `output panel` - a container for pixels; each panel in the challenge can be of a different size. The content of the input panel may rule over the size of the output panel; if the size of the output panel is given, that may rule over the content of the output panel. 
+* `function, processing` - the generating function that transforms the contents of the `input panel` to the `output panel`. Takes no other input apart from the `input panel` - that is, it has no 'hidden parameters'. All the `responses` are generated only from `challenges` and the `function`
+* `challenge` - the content of the `challenge panel`. It is a challenge in a cryptographic sense of "challenge-response".
+* `response` - the content of the `response panel`
+* `training challenge` - one that has `response` provided
+* `test challenge` - one that has no `response` provided, and the objective is to generate a `response` using a discovered `latent` skill
+* `panel`, `challenge panel` and `response panel` - a container for pixels; each panel in the challenge can be of a different size. The content of the challenge panel may rule over the size of the response panel; if the size of the response panel is given, that may rule over the content of the response panel. 
+* `skill` - the latent set of rules that can be used as a part of the `function`.`skills` are by definition, difficult to discover; it is known that the **ARC Challenge hidden riddle set** requires discovering of `skills` that are not needed to solve the **public riddle set**.
 * `op`, `ops` - primitive operation; `functions` are composed from `ops`
 * `colour` - the value of the `pixel` in the `panel` -- can be encoded as an enumeration. 
 * `pixel` - element of the panel, can take one of the legal colours.
