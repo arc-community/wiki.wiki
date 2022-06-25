@@ -14,16 +14,17 @@ if so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope
 
 ## Observations
 
-* The **test set** likely contains concepts, and requires `ops` that are not needed for the `training set`. Automated discovery of these concepts and ops is in fact the core idea of the entire challenge.
-* For each `riddle`, for each input/output panel, for each rule, the clues that are an effect of a given rule can be present multiple times. In other words, a given feature of the function can generate multiple observable, coherent clues.
-* The content of the `input panel` is not fully random, but rather, comes from a `generating function`. The generating function only ever generates content that is compatible with the `processing function` that we are looking for. This means that we can attempt to recover the `generating function` from the input panels alone, and when that is done, this might help in finding the `processing function`. This is akin to "discovering the laws of physics" for a given mini-world.
+* The **ARC Challenge hidden riddle set** likely requires `skills` that are not needed for the **Public riddle set**. Automated discovery of these concepts and `skills` is in fact the core idea of the entire challenge.
+* For each `riddle`, for each input/output `panel`, for each `skill`, the clues that are an effect of a given `skill` can be present multiple times. In other words, a given feature (or `skill`) of the `function` can generate multiple observable, coherent clues.
+* The content of the `challenge panel` is not random, but rather, comes from a `generating function`. The generating function only ever generates content that is compatible with the `processing function` that we are looking for. This means that we can attempt to recover the `generating function` from the input panels alone, and when that is done, this might help in finding the `processing function`. This is akin to "discovering which world are we in" -- or "which abstraction of the real world has been used here". 
 
 ## Approaches
 
 * Build a DSL and use AlphaGo/AlphaZero like tree search
-* Build a synthetic training data set generator. Include handmade examples of **all** of the "prior knowledge" fundamentals proposed by the original paper. Include procedural generation of new pattern generation programs.
+* Build a synthetic training data set generator. Include handmade examples of **all** of the "prior knowledge" fundamentals proposed by the original paper. Include procedural generation of new pattern generation programs. see the [Paper review](Review-of-concepts-for-the-DSL-to-cover.md)
 
 # Glossary
+
 ## General
 
 * `DSL` = a Domain Specific Language. see [Wikipedia article](https://en.wikipedia.org/wiki/Domain-specific_language)
