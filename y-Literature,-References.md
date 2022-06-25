@@ -47,6 +47,7 @@ Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/51
 ### 2020
 
 * Mar | Video (~40min) about the ARC challenge [The Hardest Kaggle Challenge](https://youtu.be/K5KDZLHsr1o) by Siraj Raval
+* Nov | Video (2h01min) Interview with the 2nd place winner [Alejandro de Miquel - 2nd ARC Kaggle Challenge](https://www.youtube.com/watch?v=W2pBAMoSx6E)
 
 ### 2021 
 
