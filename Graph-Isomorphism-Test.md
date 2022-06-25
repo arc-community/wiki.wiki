@@ -1,6 +1,6 @@
 # Intro
 
-The current analysis involves a rudimentary check – information about the color wasn't used, only shape. The transition from image to graph was done by considering the image to be an _adjacency matrix_. For each riddle satisfying the following conditions 
+The current analysis involves a rudimentary check – information about the color wasn't used, only shape. The transition from image to graph was done by firstly _binarizing_ the image and then considering it be an _adjacency matrix_. For each riddle satisfying the following conditions 
  - input & output are square matrices
  - the number of elements for each board doesn't exceed 400 (i.e. `20 x 20` max size allowed). 
 
