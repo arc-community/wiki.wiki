@@ -21,6 +21,10 @@
 * Dec | [First Steps of an Approach to the ARC Challenge based on Descriptive Grid Models and the Minimum Description Length Principle](https://arxiv.org/abs/2112.00848)
 * Dec | LARC: [Communicating Natural Programs to Humans and Machines](https://arxiv.org/abs/2106.07824), code: [samacqua/LARC](https://github.com/samacqua/LARC)
 
+### 2022
+
+* ( nothing here )
+
 ## Potentially Relevant Papers
 
 ### 2021
