@@ -1,7 +1,8 @@
 # From the paper review
 
-* Aeflexes
-    * all of the basic assembly functions; registers, memories; stack; tables as per WASM specification
+* Reflexes
+    * All of the basic assembly functions; registers, memories; stack; tables as per `WASM` specification
+        * if we are to use the `icecuber` unifying "image" type, then the mem access instructions are like "multiple memories" concept of `WASM`
 * Assumption that information in the universe follows a modular and/or hierarchical structure
     * trees of structs, abstract objects with body, or a "hidden body"
 * Assumptions regarding causality 
