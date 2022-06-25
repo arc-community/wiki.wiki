@@ -17,6 +17,7 @@
 * Mar | [Fast and flexible: Human program induction in abstract reasoning tasks](https://arxiv.org/abs/2103.05823)
 * Apr | [Object-centric Compositional Imagination for Visual Abstract Reasoning](https://openreview.net/forum?id=rCzfIruU5x5)
 * Jun | [A Neurosymbolic Approach to Abstraction and Reasoning](https://dspace.mit.edu/bitstream/handle/1721.1/139305/Alford-salford-meng-eecs-2021-thesis.pdf?sequence=1&isAllowed=y) (S. Alford's master thesis, 2021)
+* Jun | [ensemble of best solutions to the ARC Challenge](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/discussion/234352) (discussion)
 * Oct | [Neural-guided, Bidirectional Program Search for Abstraction and Reasoning](https://arxiv.org/abs/2110.11536)
 * Dec | [First Steps of an Approach to the ARC Challenge based on Descriptive Grid Models and the Minimum Description Length Principle](https://arxiv.org/abs/2112.00848)
 * Dec | LARC: [Communicating Natural Programs to Humans and Machines](https://arxiv.org/abs/2106.07824), code: [samacqua/LARC](https://github.com/samacqua/LARC)
