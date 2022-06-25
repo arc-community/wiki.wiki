@@ -1,9 +1,10 @@
 # From the paper review
 
-* reflexes
+* Aeflexes
     * all of the basic assembly functions; registers, memories; stack; tables as per WASM specification
-* assumption that information in the universe follows a modular and/or hierarchical structure
-* assumptions regarding causality 
+* Assumption that information in the universe follows a modular and/or hierarchical structure
+    * trees of structs, abstract objects with body, or a "hidden body"
+* Assumptions regarding causality 
 * Spatio-temporal continuity
     * Persistence of objects - objects do not suddenly cease to exist and do not suddenly materialize
     * Contact: objects do not act at a distance, and cannot interpenetrate. Note, however, that in a 2D projection of a latent 3D world it might appear as if objects do interpenetrate even if they do not in the latent higher-dimensional world.
@@ -12,7 +13,7 @@
 * Objects move as continuous, connected, bounded wholes
 
 * Objects can be similar or distinct; they can belong to a class
-* Objects of certain class and possess certain properties and methods
+* Objects of a certain class possess certain properties and methods derived from that class
 * Orientation (up, down, left right) and navigation (find path) in 2D in 3D
 * Goal-directedness -- expectation that the environment includes agents (objects) that behave according to inner goals
 * Natural numbers
@@ -29,8 +30,9 @@
     * notion of orientation
     * relation of in/out, close, far, partial-overlap, boundary 
   
+# General concepts from the paper
 
-measurement of intelligence: `Intelligence is a skill-acquisition efficiency`
+Measurement of intelligence: `Intelligence is a skill-acquisition efficiency`
 where 'skill' = a program (set of instructions) that solves a particular task
 `efficiency`  = resource efficiency - both in energy (compute) and amount of data presented in the riddle
 
@@ -43,7 +45,7 @@ I am planning to make a series of new, parametric riddles, for the "solver" to s
 
 Contrary to what the original paper claims, human intelligence is not a "small data" problem. 
 
-The reason why many of these riddles are solvable to humans is that humans did see a lot of examples for each of the concepts of gravity, object persistence, inertia, reflection, symmetry&rotation, completing the pattern, et cetera, ad nauseum. Some of these concepts are so useful for survival that they got baked into our DNA. Others, we can learn by getting help from our parents, which got help from their parents e.t.c. 
+The reason why many of these riddles are solvable to humans is that humans did see a lot of examples for each of the concepts of gravity, object persistence, inertia, reflection, symmetry&rotation, completing the pattern, et cetera, ad nauseam. Some of these concepts are so useful for survival that they got baked into our DNA. Others, we can learn by getting help from our parents, which got help from their parents e.t.c. 
 
 In fact, in human intelligence, it is fairly rare that any single human discovers a new, widely useful concept. 
 
