@@ -22,6 +22,9 @@ if so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope
 
 * Build a DSL and use AlphaGo/AlphaZero like tree search
 * Build a synthetic training data set generator. Include handmade examples of **all** of the "prior knowledge" fundamentals proposed by the original paper. Include procedural generation of new pattern generation programs. see the [Paper review](Review-of-concepts-for-the-DSL-to-cover.md)
+* A `skill` can be considered `useful` if it is used in at least two or more riddles
+    * it is even stronger if it is used in conjunction with other `useful` `skills` rather than alone
+
 
 # Glossary
 
