@@ -1,6 +1,6 @@
 # Intro
 
-The current analysis involves a rudimentary check. For each riddle satisfying the following conditions 
+The current analysis involves a rudimentary check – information about the color wasn't used, only shape. For each riddle satisfying the following conditions 
  - input & output are square matrices
  - the number of elements for each board doesn't exceed 400 (i.e. `20 x 20` max size allowed). 
 
