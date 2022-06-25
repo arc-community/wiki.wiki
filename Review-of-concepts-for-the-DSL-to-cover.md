@@ -1,18 +1,23 @@
-# From the paper review
+# Basic priors
+
+The original ARC paper proposes to hard-code the following "basic priors" into the AI system:
 
 * Reflexes
     * All of the basic assembly functions; registers, memories; stack; tables as per `WASM` specification
         * if we are to use the `icecuber` unifying "image" type, then the mem access instructions are like "multiple memories" concept of `WASM` -- see [multi-memory](https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md)
 * Assumption that information in the universe follows a modular and/or hierarchical structure
-    * trees of structs, abstract objects with body, or a "hidden body"
-* Assumptions regarding causality 
+    * trees of structs, abstract objects with body, or objects with a "hidden body"
+* Assumptions regarding causality
+    * note that in human reasoning, reverse-time reasoning is often used to a good effect
+    * some classes of objects obey the arrow of time, some are timeless
 * Spatio-temporal continuity
     * Persistence of objects - objects do not suddenly cease to exist and do not suddenly materialize
     * Contact: objects do not act at a distance, and cannot interpenetrate. Note, however, that in a 2D projection of a latent 3D world it might appear as if objects do interpenetrate even if they do not in the latent higher-dimensional world.
     * Counting of objects
 * Separating objects from the background
 * Objects move as continuous, connected, bounded wholes
-
+* Object has a boundary between itself and the background, or another object
+* Background is an object
 * Objects can be similar or distinct; they can belong to a class
 * Objects of a certain class possess certain properties and methods derived from that class
 * Orientation (up, down, left right) and navigation (find path) in 2D in 3D
@@ -20,22 +25,28 @@
 * Natural numbers
 * Theory of mind -- other agents may act similar to oneself
 * Agent = object that has internal OODA loop (observe, orient, decide, act)
-* non-agent = object that is only acted upon by the environment or other agents -- no internal OODA loop
+* Non-agent = object that is only acted upon by the environment or other agents - can still hold state but has internal OODA loop (or an inactive one)
 * Environment is an agent that is always present
 * Agents may act contingently and reciprocally.
-    * contingently -- they are prepare for something that may or may not happen
+    * contingently = they prepare for something that may or may not happen
     * reciprocally = ??
-* Natural numbers, and operations -- addition/substraction, comparison, sorting
+* Natural numbers, and operations -- addition/substraction, comparison, sorting, maybe multiplication
 * Elementary geometry and topology
     * notion of distance
-    * notion of orientation
+    * notion of orientation - "where is the top" of an object, and which direction does it point
     * relation of in/out, close, far, partial-overlap, boundary 
-  
-# General concepts from the paper
+    * notion of larger, smaller, 
+* Object can produce or consume other objects
 
-Measurement of intelligence: `Intelligence is a skill-acquisition efficiency`
+## Other notable concepts from the paper
+
+### Measurement of intelligence
+
+`Intelligence is a skill-acquisition efficiency`
 where 'skill' = a program (set of instructions) that solves a particular task
 `efficiency`  = resource efficiency - both in energy (compute) and amount of data presented in the riddle
+
+### Overfitting, overspecialisation
 
 `Unlimited priors produce systems with no generalisation power` -- meaning, they overfit
 
