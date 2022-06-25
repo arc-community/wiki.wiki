@@ -37,6 +37,7 @@ The original ARC paper proposes to hard-code the following "basic priors" into t
     * relation of in/out, close, far, partial-overlap, boundary 
     * notion of larger, smaller, 
 * Object can produce or consume other objects
+* symmetry, rotation, translation
 
 ## Effects that are known to throw off classic ML algorithms
 
