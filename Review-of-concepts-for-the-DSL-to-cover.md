@@ -4,9 +4,9 @@ The original ARC paper proposes to hard-code the following "basic priors" into t
 
 * Reflexes
     * All of the basic assembly functions; registers, memories; stack; tables as per `WASM` specification
-        * if we are to use the `icecuber` unifying "image" type, then the mem access instructions are like "multiple memories" concept of `WASM` -- see [multi-memory](https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md)
+        * if we are to use the `icecuber` unifying "image" type, then the mem access instructions are like the "multiple memories" concept of `WASM` -- see [multi-memory](https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md)
 * Assumption that information in the universe follows a modular and/or hierarchical structure
-    * trees of structs, abstract objects with body, or objects with a "hidden body"
+    * trees of structs, abstract objects with a body, or objects with a "hidden body"
 * Assumptions regarding causality
     * note that in human reasoning, reverse-time reasoning is often used to a good effect
     * some classes of objects obey the arrow of time, some are timeless
@@ -24,13 +24,13 @@ The original ARC paper proposes to hard-code the following "basic priors" into t
 * Goal-directedness -- expectation that the environment includes agents (objects) that behave according to inner goals
 * Natural numbers
 * Theory of mind -- other agents may act similar to oneself
-* Agent = object that has internal OODA loop (observe, orient, decide, act)
+* Agent = object that has an internal OODA loop (observe, orient, decide, act)
 * Non-agent = object that is only acted upon by the environment or other agents - can still hold state but has internal OODA loop (or an inactive one)
 * Environment is an agent that is always present
 * Agents may act contingently and reciprocally.
     * contingently = they prepare for something that may or may not happen
     * reciprocally = ??
-* Natural numbers, and operations -- addition/substraction, comparison, sorting, maybe multiplication
+* Natural numbers, and operations -- addition/subtraction, comparison, sorting, maybe multiplication. Even, odd, prime
 * Elementary geometry and topology
     * notion of distance
     * notion of orientation - "where is the top" of an object, and which direction does it point
@@ -54,7 +54,7 @@ In the training examples, there is 1 target for left-right transformation (magni
 where 'skill' = a program (set of instructions) that solves a particular task
 `efficiency`  = resource efficiency - both in energy (compute) and amount of data presented in the riddle
 
-### Overfitting, overspecialisation
+### Overfitting, over specialisation
 
 `Unlimited priors produce systems with no generalisation power` -- meaning, they overfit
 
