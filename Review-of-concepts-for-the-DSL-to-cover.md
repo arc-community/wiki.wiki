@@ -1,0 +1,57 @@
+# From the paper review
+
+* reflexes
+    * all of the basic assembly functions; registers, memories; stack; tables as per WASM specification
+* assumption that information in the universe follows a modular and/or hierarchical structure
+* assumptions regarding causality 
+* Spatio-temporal continuity
+    * Persistence of objects - objects do not suddenly cease to exist and do not suddenly materialize
+    * Contact: objects do not act at a distance, and cannot interpenetrate. Note, however, that in a 2D projection of a latent 3D world it might appear as if objects do interpenetrate even if they do not in the latent higher-dimensional world.
+    * Counting of objects
+* Separating objects from the background
+* Objects move as continuous, connected, bounded wholes
+
+* Objects can be similar or distinct; they can belong to a class
+* Objects of certain class and possess certain properties and methods
+* Orientation (up, down, left right) and navigation (find path) in 2D in 3D
+* Goal-directedness -- expectation that the environment includes agents (objects) that behave according to inner goals
+* Natural numbers
+* Theory of mind -- other agents may act similar to oneself
+* Agent = object that has internal OODA loop (observe, orient, decide, act)
+* non-agent = object that is only acted upon by the environment or other agents -- no internal OODA loop
+* Environment is an agent that is always present
+* Agents may act contingently and reciprocally.
+    * contingently -- they are prepare for something that may or may not happen
+    * reciprocally = ??
+* Natural numbers, and operations -- addition/substraction, comparison, sorting
+* Elementary geometry and topology
+    * notion of distance
+    * notion of orientation
+    * relation of in/out, close, far, partial-overlap, boundary 
+  
+
+measurement of intelligence: `Intelligence is a skill-acquisition efficiency`
+where 'skill' = a program (set of instructions) that solves a particular task
+`efficiency`  = resource efficiency - both in energy (compute) and amount of data presented in the riddle
+
+`Unlimited priors produce systems with no generalisation power` -- meaning, they overfit
+
+
+# Motivation
+
+I am planning to make a series of new, parametric riddles, for the "solver" to solve. These are to be generated using a DSL (domain-specific language) that will also be available for the solver to use. 
+
+Contrary to what the original paper claims, human intelligence is not a "small data" problem. 
+
+The reason why many of these riddles are solvable to humans is that humans did see a lot of examples for each of the concepts of gravity, object persistence, inertia, reflection, symmetry&rotation, completing the pattern, et cetera, ad nauseum. Some of these concepts are so useful for survival that they got baked into our DNA. Others, we can learn by getting help from our parents, which got help from their parents e.t.c. 
+
+In fact, in human intelligence, it is fairly rare that any single human discovers a new, widely useful concept. 
+
+Case in point: All of the "Atari Games" worlds are simplified versions of the real world. For solution, humans draw on skills that are applicable in the outer world. 
+
+When it comes to the ARC riddles in "challenge mode" (under constrained compute resources), it's more about classifying which of these already-well-trained concepts apply in the specific scenario, rather than discovering them anew.
+
+When it comes to discovering new concepts from scratch, one does that by having "big data" and unlimited compute for each concept. Once a concept is trained up, the system can use it to solve more riddles.
+
+Ideally, we want to do both "challenge mode" and "general concept discovery" -- hence, a logical starting point is to have a data generator.
+
