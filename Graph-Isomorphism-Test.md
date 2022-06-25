@@ -1,11 +1,12 @@
 # Intro
 
-The current analysis involves a rudimentary check – information about the color wasn't used, only shape. For each riddle satisfying the following conditions 
+The current analysis involves a rudimentary check – information about the color wasn't used, only shape. The transition from image to graph was done by considering the image to be an _adjacency matrix_. For each riddle satisfying the following conditions 
  - input & output are square matrices
  - the number of elements for each board doesn't exceed 400 (i.e. `20 x 20` max size allowed). 
 
 the input-output pairs were tested for isomorphism; if the graphs had the same shape, a graph isomorphism was searched, and if they were different shapes, the smallest graph was considered a subgraph and was searched after in the bigger graph.
 
+The idea is to search for structure between the pairs. If such an isomorphism exists, then there is an identical structural primitive that exists in both boards. By incorporating more information about the nodes (i.e. pixels), such as the color, we might identify stronger patterns. The information can be leveraged by a DSL, and can provide further backbone to experiments with _message passing networks_ or _cellular automata_.
 # Train ([res_train.txt](https://github.com/arc-community/wiki/files/8984572/res_train.txt))
 ```shell
 Riddles found                     : 81
@@ -99,6 +100,8 @@ Counter({'25ff71a9': 2,
 ```shell
 Riddles found                     : 61
 Total number of input-output pairs: 189
+
+# breakdown
 Counter({'dc2aa30b': 3,
          '27a77e38': 3,
          'ce039d91': 4,
