@@ -45,7 +45,7 @@ We can distinguish the following items of interest:
 * `test challenge` - one that has no `response` provided, and the objective is to generate a `response` using a discovered `latent` skill
 * `board`, `challenge board` and `response board` - a container for pixels; each board in the challenge can be of a different size. The content of the challenge board may rule over the size of the response board; if the size of the response board is given, that may rule over the content of the response board. 
 * `skill` - the latent set of rules that can be used as a part of the `function`.`skills` are by definition, difficult to discover; it is known that the **ARC Challenge hidden riddle set** requires discovering of `skills` that are not needed to solve the **public riddle set**.
-* `op`, `ops` - primitive operation; `functions` are composed from `ops`
+* `op`, `ops` - primitive operation; `skills` are composed out of many ops and are parametric; `functions` are composed of both `skills` and basic `ops`
 * `colour` - the value of the `pixel` in the `board` -- can be encoded as an enumeration. 
 * `pixel` - element of the board, can take one of the legal colours.
 
