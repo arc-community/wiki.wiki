@@ -38,6 +38,13 @@ The original ARC paper proposes to hard-code the following "basic priors" into t
     * notion of larger, smaller, 
 * Object can produce or consume other objects
 
+## Effects that are known to throw off classic ML algorithms
+
+* Distributional shift
+
+![image](https://user-images.githubusercontent.com/1606347/175783942-9f42e4ee-d7ab-4fbe-ae1b-e872085d46bc.png)
+In the training examples, there is 1 target for left-right transformation (magnify x2) and 2 targets for the top-down transformation (basic fill), but in the test panel, there are multiple targets. 
+
 ## Other notable concepts from the paper
 
 ### Measurement of intelligence
