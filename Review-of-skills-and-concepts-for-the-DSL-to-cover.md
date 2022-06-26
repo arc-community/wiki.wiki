@@ -1,6 +1,6 @@
 # Basic priors
 
-The original ARC paper proposes to hard-code the following "basic priors" into the AI system:
+The original ARC paper proposes to hard-code the following "basic priors", represented by `innate skills` into the AI system:
 
 * Reflexes
     * All of the basic assembly functions; registers, memories; stack; tables as per `WASM` specification
