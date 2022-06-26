@@ -4,9 +4,9 @@
 
 Try some riddles of the ARC challenge in your browser: [The ARC Game](https://volotat.github.io/ARC-Game/)
 
-Then make sure to see the [glossary](#Glossary)
+Then, make sure to see the [glossary](#Glossary)
 
-if so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope)
+If so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope)
 
 
 
