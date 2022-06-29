@@ -42,7 +42,7 @@
 * [Notebook with visualizations of all training and test examples](https://www.kaggle.com/code/lopuhin/check-all-train-and-test-examples/notebook)
 * [The ARC Game](https://volotat.github.io/ARC-Game/)
 
-* **1st place**: icecuber, Code: [datasets/icecuber/arc-solution-source-files](https://www.kaggle.com/datasets/icecuber/arc-solution-source-files), 
+* **1st place**: icecuber, Code was released at [datasets/icecuber/arc-solution-source-files](https://www.kaggle.com/datasets/icecuber/arc-solution-source-files) and as a cleaned up version on github at [top-quarks/ARC-solution](https://github.com/top-quarks/ARC-solution), 
 Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/512959a7214eb7142283f481bac7363b
 
 * **2nd place**: Alejandro & Roderic & Yuji; Code: [alejandrodemiquel/ARC_Kaggle](https://github.com/alejandrodemiquel/ARC_Kaggle); blog post: [Finishing 2nd in Kaggle's Abstraction and Reasoning Challenge](https://blog.jovian.ai/finishing-2nd-in-kaggles-abstraction-and-reasoning-challenge-24e59c07b50a) ; video interview (2h01min) [Interview with the 2nd place winner, Alejandro de Miquel - 2nd ARC Kaggle Challenge](https://www.youtube.com/watch?v=W2pBAMoSx6E)
