@@ -35,7 +35,9 @@
 ### 2022 
 
 * May | [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
+* May | "we propose that the goal of intelligence is to occupy space, abstractly"; "A novel theory of behaviour: we are not reward maximizers; instead, we propose that agents optimize occupancy of path action-state space. This simple principle generates complex behaviours." - [Seeking entropy: Complex behaviour from intrinsic motivation to occupy action-state path space](https://arxiv.org/pdf/2205.10316.pdf)
 * Jun | [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://github.com/HazyResearch/flash-attention)
+
 
 ## Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
 
