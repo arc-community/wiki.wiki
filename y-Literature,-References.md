@@ -35,6 +35,7 @@
 ### 2022 
 
 * May | [Using Natural Language and Program Abstractions to Instill Human Inductive Biases in Machines](https://arxiv.org/abs/2205.11558) (DeepMind)
+* Jun | [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://github.com/HazyResearch/flash-attention)
 
 ## Kaggle ARC (Abstraction & Reasoning Challenge) Competition Results 
 
