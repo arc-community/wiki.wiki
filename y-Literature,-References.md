@@ -24,7 +24,7 @@
 
 ### 2022
 
-* ( nothing here )
+* Jun | [Differentiable Finite State Machines - Continuous optimization for discrete control](https://google-research.github.io/self-organising-systems/2022/diff-fsm/)
 
 ## Potentially Relevant Papers
 
