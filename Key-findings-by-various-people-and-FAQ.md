@@ -26,3 +26,9 @@ The model and search procedure are the most important parts.
 - A simple approach would be to auto-regressively generate whole graphs without incorporating intermediate outputs of the sub-graphs, e.g. similar to a language model conditioned on the training examples, maybe with a perceiver architecture that allows a variable number of training examples.
 - more complex would be to generate solutions incrementally, e.g. also looking at outputs of intermediate graph candidates or sub-graphs and estimating their relevance with a neural network so that highest scoring graphs could be extended or mutated.
 
+
+# Yannic Kilcher 
+
+Q: What do you have in mind with this repo -- https://github.com/arc-community/arc ?
+A: For now, an agent simply implements the solve_problem (or so) method and hints are privileged information. the goal is obviously to use no hints. When working on a problem, It's often useful to focus on particular sub-problems. while doing this, you'll want to "cheat" and just assume you know the solution to the rest of the problems. For example, if the full problems turn out to be very difficult, we may start with knowing the output board size, the number of colours used, etc. to make the problem easier. Then, over time, we progress to not rely on these hints
+
