@@ -1,4 +1,4 @@
-# Key links
+# I am fresh, what is this?
 
 <img align="right" src="ARC-logo.png">Start here: the [original paper `On the Measure of Intelligence` by Francois Chollet](https://arxiv.org/pdf/1911.01547.pdf)
 
@@ -8,7 +8,7 @@ Then, make sure to see the [glossary](#Glossary)
 
 If so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope)
 
-
+After this, go and explore. 
 
 
 # Glossary
