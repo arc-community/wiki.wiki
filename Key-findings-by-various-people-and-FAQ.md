@@ -28,6 +28,25 @@ The model and search procedure are the most important parts.
 - more complex would be to generate solutions incrementally, e.g. also looking at outputs of intermediate graph candidates or sub-graphs and estimating their relevance with a neural network so that highest scoring graphs could be extended or mutated.
 
 
+# George Rey
+
+## Concepts and Ideas
+
+### Observations
+
+* The **ARC Challenge hidden riddle set** likely requires `skills` that are not needed for the **Public riddle set**. Automated discovery of these concepts and `skills` is in fact the core idea of the entire challenge. Expect **at least** a `distribution shift`.
+* For each `riddle`, for each input/output `board`, for each `skill`, the clues that are an effect of a given `skill` can be present multiple times. In other words, a given feature (or `skill`) of the `function` can generate multiple observable, coherent clues.
+* The content of the `challenge board` is not random, but rather, comes from a `generating function`. The generating function only ever generates content that is compatible with the `processing function` that we are looking for. This means that we can attempt to recover the `generating function` from the input boards alone, and when that is done, this might help in finding the `processing function`. This is akin to "discovering which world are we in" -- or "which abstraction of the real world has been used here". 
+
+### Approaches
+
+* Build a DSL and use AlphaGo/AlphaZero like tree search
+* Build a synthetic training data set generator. Include handmade examples of **all** of the "prior knowledge" fundamentals proposed by the original paper. Include procedural generation of new pattern generation programs. see the [Paper review](Review-of-concepts-for-the-DSL-to-cover.md)
+* A `skill` can be considered `useful` if it is used in at least two or more riddles
+    * it is even stronger if it is used in conjunction with other `useful` `skills` rather than alone
+
+
+
 # Yannic Kilcher 
 
 Q: What do you have in mind with this repo -- https://github.com/arc-community/arc ?
