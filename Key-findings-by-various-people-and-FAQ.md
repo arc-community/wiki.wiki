@@ -3,7 +3,8 @@ Here I will gather key insights gathered from a variety of places, but primarily
 # Andreaskopf
 
 Q: Do you think without the time restriction of 9 hrs we can solve a lot more than he did with it?
-A: yes, I am optimistic that we search deeper graphs and find solutions quicker than with the ice-cuber search. There is a bit of a challenge to generate 'meaningful' input examples for the DSL, but there are some obvious possibilities which we can try first, e.g. generate randomly, recombine parts of the ARC examples, use a generative model, shrink and discretize natural images or abstract art datasets.
+
+A: Yes, I am optimistic that we search deeper graphs and find solutions quicker than with the ice-cuber search. There is a bit of a challenge to generate 'meaningful' input examples for the DSL, but there are some obvious possibilities which we can try first, e.g. generate randomly, recombine parts of the ARC examples, use a generative model, shrink and discretize natural images or abstract art datasets.
 
 The big challenges are riddles which cannot be effectively represented with the given DSL function set. The simplest way to reduce this problem will be to enhance the set of DSL functions, e.g. we could at least ensure that solutions for all public riddles could be represented.
 Making the DSL more general (e.g. Turing complete) would also be a possibility but we would then have to integrate the human priors somehow in a different form, e.g. we cannot let the system automatically generate a curriculum of training examples without guiding or constraining this to the set of riddles with ARC priors ... riddles would probably become quickly unsolvable for humans and look nothing like the real ARC examples (which in many cases are easily solvable for humans)
@@ -30,5 +31,6 @@ The model and search procedure are the most important parts.
 # Yannic Kilcher 
 
 Q: What do you have in mind with this repo -- https://github.com/arc-community/arc ?
+
 A: For now, an agent simply implements the solve_problem (or so) method and hints are privileged information. the goal is obviously to use no hints. When working on a problem, It's often useful to focus on particular sub-problems. while doing this, you'll want to "cheat" and just assume you know the solution to the rest of the problems. For example, if the full problems turn out to be very difficult, we may start with knowing the output board size, the number of colours used, etc. to make the problem easier. Then, over time, we progress to not rely on these hints
 
