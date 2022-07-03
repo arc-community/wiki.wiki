@@ -28,6 +28,16 @@ The model and search procedure are the most important parts.
 - more complex would be to generate solutions incrementally, e.g. also looking at outputs of intermediate graph candidates or sub-graphs and estimating their relevance with a neural network so that highest scoring graphs could be extended or mutated.
 
 
+---
+Q: Has someone made a list of human instructions for how to generate the correct transformation?
+
+A: There are already a number of human instructions on how to generate the correct transformation for many ARC examples, e.g. see:   https://github.com/samacqua/LARC
+
+But I fear that the numbers here are WAY too small. And of course, these solution instructions are only one part .. the more challenging part is to discover the rule behind the riddle based on the training examples. And here the big challenge is not to limit your agent types of riddles that you can inspect in the public data but to train it in a general way based on what humans know and can solve.
+
+IMO a true pro approach would teach the system a wide range of common concepts, like objects/background segmentation, edges, corners, round&square, filled&hallow, basic shapes (square, rectangle, triangle, circle), outside/inside, repetition, lines, order, symmetries, sizes, count, distances, pattern completions, behaviour (bounce, attract, repel), walls, mazes, logic, basic algorithmic shapes (spiral, meander), logic, set operations, exclusion etc.
+It is pretty futile to train systems only on the public ARC dataset ... the distribution of possible human-solvable riddles is much larger and the given training set is a joke, it is as if you gave a language model 800 sentences and would expect it to outperform models trained on the whole internet.
+
 # George Rey
 
 ## Concepts and Ideas
@@ -45,6 +55,12 @@ The model and search procedure are the most important parts.
 * A `skill` can be considered `useful` if it is used in at least two or more riddles
     * it is even stronger if it is used in conjunction with other `useful` `skills` rather than alone
 
+Q: Would coding the operations in OpenCL or CUDA accelerate them enough to be worthwhile for the brute-force program search?
+A: If we are doing an extensive program search, it makes sense to try a given program on all the riddles at the same time -- single program, multiple data,
+
+This way, as long as we have the riddles in batches of 32, we would be able to fill the GPU parallel processing pipeline and achieve speedup, 
+
+Since I happen to be the CUDA kernels person, I might want to go and test that at some point 
 
 
 # Yannic Kilcher 
