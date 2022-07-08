@@ -2,7 +2,7 @@
 
 ### 2019
 
-* Nov | [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), data: [fchollet/ARC](https://github.com/fchollet/ARC)
+* Nov | [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), data and original github: [fchollet/ARC](https://github.com/fchollet/ARC) 
 
 ### 2020
  
