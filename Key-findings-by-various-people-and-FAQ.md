@@ -64,6 +64,8 @@ Since I happen to be the CUDA kernels person, I might want to go and test that a
 
 ## Observation after solving some riddles manually
 
+### Structure of a datapoint
+
 When hand-solving the riddle, I observe that my eyes repeatedly jump between panels; I guess that I am trying to find associations between panels. I can see 3 directions of associations:
     * "always for challenge panels" (e.g. "every challenge panel has a single object in it")
     * "always for (challenge and response) pair" (e.g. the response panels are always different size than challenge panels)
@@ -81,7 +83,15 @@ where x,y,= random, and x!=y
 
 In other words, for the given riddle, give hints to the classifier not only from the challenge-response pair, but also from the "list of challenges" and "list of responses"
 
+### Representation of the data
 
+The human visual gives a logit response; that is, networks that take "mean value" and the general concepts of "higher/lower" like resnet, do well to replicate the visual cortex performance on natural-light photos.
+
+In this challenge, we have "images" that are not like natural images. They have colours, but the colours are unordered: there is no "brighter" colour. They are more like a category. Hence, instead of integer or float value, we should think about another representation that is more suitable to express the intention of the information. 
+
+One such representation is "one hot" -- where each colour is assigned a category. 
+
+We could try a simplified riddle subset that only has 2 distinct colours or 3, 4 distinct colours, to validate this concept.
 
 
 
