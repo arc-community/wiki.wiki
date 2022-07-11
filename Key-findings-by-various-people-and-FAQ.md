@@ -62,6 +62,29 @@ This way, as long as we have the riddles in batches of 32, we would be able to f
 
 Since I happen to be the CUDA kernels person, I might want to go and test that at some point 
 
+## General observations
+
+* When hand-solving the riddle, I observe my eyes to repeatedly jump between panels; I guess that I am trying to find associations between panels. I can see 3 directions of associations:
+    * "always for challenge panels" (e.g. "every challenge panel has a single object in it")
+    * "always for (challenge and response) pair" (e.g. the response panels are always different size than challenge panels)
+    * "always for response panels" (e.g. "every response panel only uses background and a single foreground color")
+
+This suggests a topology for training a task classifier:
+
+```
+datapoint content:
+* input : tuple(pair(challenge(x),challenge(y)),pair(challenge(x),response(x)), pair(response(x), response(y)) ) where x!=y, 
+* output: tuple(category_of_riddle(multiHot), opsUsed(multiHot))
+
+where x,y,= random, and x!=y
+```
+
+In other words, for the given riddle, give hints to the classifier not only from the challenge-response pair, but also from the "list of challenges" and "list of responses"
+
+
+
+
+
 
 # Yannic Kilcher 
 
