@@ -62,9 +62,9 @@ This way, as long as we have the riddles in batches of 32, we would be able to f
 
 Since I happen to be the CUDA kernels person, I might want to go and test that at some point 
 
-## General observations
+## Observation after solving some riddles manually
 
-* When hand-solving the riddle, I observe my eyes to repeatedly jump between panels; I guess that I am trying to find associations between panels. I can see 3 directions of associations:
+When hand-solving the riddle, I observe that my eyes repeatedly jump between panels; I guess that I am trying to find associations between panels. I can see 3 directions of associations:
     * "always for challenge panels" (e.g. "every challenge panel has a single object in it")
     * "always for (challenge and response) pair" (e.g. the response panels are always different size than challenge panels)
     * "always for response panels" (e.g. "every response panel only uses background and a single foreground color")
