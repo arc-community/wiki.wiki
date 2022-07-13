@@ -48,7 +48,20 @@
 * **1st place**: icecuber, Code was released at [datasets/icecuber/arc-solution-source-files](https://www.kaggle.com/datasets/icecuber/arc-solution-source-files) and as a cleaned up version on github at [top-quarks/ARC-solution](https://github.com/top-quarks/ARC-solution) that also contains a short documentation [ARC-solution_documentation.pdf](https://raw.githubusercontent.com/top-quarks/ARC-solution/master/ARC-solution_documentation.pdf), 
 Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/512959a7214eb7142283f481bac7363b
 
+Results of the icecuber code on training and evaluation with different arguments:
+```
+Arg: 3; Total: 835; Solved: 377; Accuracy: 45.1%
+Arg: 23; Total: 835; Solved: 354; Accuracy: 42.4%
+Arg: 33; Total: 835; Solved: 358; Accuracy: 42.9%
+Arg: 4; Total: 753; Solved: 376; Accuracy: 49.9%
+```
+
+All generated outputs of the icecuber solution for the training and evaluation set can be found [here](https://github.com/arc-community/arc-research/tree/dev/prototyping/icecuber_docker/output).
+
 * **2nd place**: Alejandro & Roderic & Yuji; Code: [alejandrodemiquel/ARC_Kaggle](https://github.com/alejandrodemiquel/ARC_Kaggle); blog post: [Finishing 2nd in Kaggle's Abstraction and Reasoning Challenge](https://blog.jovian.ai/finishing-2nd-in-kaggles-abstraction-and-reasoning-challenge-24e59c07b50a) ; video interview (2h01min) [Interview with the 2nd place winner, Alejandro de Miquel - 2nd ARC Kaggle Challenge](https://www.youtube.com/watch?v=W2pBAMoSx6E)
+
+## A study on the Abstraction and Reasoning Corpus (ARC)
+[dereklarson](https://github.com/dereklarson) forked Chollet's ARC repository and created [ARC_study](https://github.com/dereklarson/ARC_study). ARC study contains clean python code to model ARC riddles (e.g. boards) transformations and solution graphs and a (Streamlit) web visualization of manually found solutions. See [here](https://arc.dereklarson.info/) for an interactive visual demonstration of the system at work.
 
 ## Other Resources
 
