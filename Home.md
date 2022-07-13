@@ -8,6 +8,10 @@ Then, make sure to see the [glossary](#Glossary)
 
 If so inclined, you can take a look at our [Charter and Scope](Charter-and-Scope)
 
+# What's the easiest way to contribute?
+
+please see our list of [solved an unsolved riddles](https://github.com/arc-community/arc/wiki/Riddles)
+
 After this, go and explore. 
 
 
