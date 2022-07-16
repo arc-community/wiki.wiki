@@ -1,3 +1,6 @@
+See also: Yannic's wiki page: https://github.com/arc-community/arc/wiki/Concepts
+
+
 # Basic priors
 
 The original ARC paper proposes to hard-code the following "basic priors", represented by `innate skills` into the AI system:
