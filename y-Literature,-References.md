@@ -77,3 +77,5 @@ All generated outputs of the icecuber solution for the training and evaluation s
 ### 2022
 
 ARC Challenge 2: on [Lab42](https://lab42.global/challenge/)
+
+* Jul | Matt Mahoney's  [Large Text Compression challenge](http://www.mattmahoney.net/dc/text.html)
