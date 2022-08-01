@@ -46,6 +46,9 @@
 * [Notebook with visualizations of all training and test examples](https://www.kaggle.com/code/lopuhin/check-all-train-and-test-examples/notebook)
 * [The ARC Game](https://volotat.github.io/ARC-Game/)
 
+* 2021 April: 1st and 3rd place ensemble [ARC Late Submission: 29 tasks](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/discussion/234352)
+* In total 49/100 of the private tasks were solved at least once: [Which tasks were solved](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/discussion/157640)
+
 * **1st place**: icecuber, Code was released at [datasets/icecuber/arc-solution-source-files](https://www.kaggle.com/datasets/icecuber/arc-solution-source-files) and as a cleaned up version on github at [top-quarks/ARC-solution](https://github.com/top-quarks/ARC-solution) that also contains a short documentation [ARC-solution_documentation.pdf](https://raw.githubusercontent.com/top-quarks/ARC-solution/master/ARC-solution_documentation.pdf), 
 Dockerfile to try the 1st place solution: https://gist.github.com/japonophile/512959a7214eb7142283f481bac7363b
 
@@ -65,6 +68,9 @@ All generated outputs of the icecuber solution for the training and evaluation s
 [dereklarson](https://github.com/dereklarson) forked Chollet's ARC repository and created [ARC_study](https://github.com/dereklarson/ARC_study). ARC study contains clean python code to model ARC riddles (e.g. boards) transformations and solution graphs and a (Streamlit) web visualization of manually found solutions. See [here](https://arc.dereklarson.info/) for an interactive visual demonstration of the system at work.
 
 ## Other Resources
+
+### 2016
+* Oct | DeepMind Blog [Differentiable neural computers](https://www.deepmind.com/blog/differentiable-neural-computers) (DNC)
 
 ### 2020
 
