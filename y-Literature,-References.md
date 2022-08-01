@@ -76,7 +76,7 @@ All generated outputs of the icecuber solution for the training and evaluation s
 * Oct | DeepMind Blog [Differentiable neural computers](https://www.deepmind.com/blog/differentiable-neural-computers) (DNC)
 
 ### 2018
-MIT Course [Introduction to Program Synthesis](https://people.csail.mit.edu/asolar/SynthesisCourse/index.htm) by Armando Solar-Lezama
+* MIT Course [Introduction to Program Synthesis](https://people.csail.mit.edu/asolar/SynthesisCourse/index.htm) by Armando Solar-Lezama
 
 ### 2020
 
