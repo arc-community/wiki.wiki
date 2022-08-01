@@ -7,7 +7,7 @@
 ### 2020
  
 * Jun | [DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program](https://arxiv.org/abs/2006.08381) code: [ellisk42/ec](https://github.com/ellisk42/ec)
-* Nov | [Neural Abstract Reasoner](https://arxiv.org/abs/2011.09860)
+* Nov | [Neural Abstract Reasoner](https://arxiv.org/abs/2011.09860), Poster & Video: [DNC-Transformer Hybrid Architecture](https://eucys2021.usal.es/computing-03-2021/), (skepticism: [on github](https://github.com/fchollet/ARC/issues/82), [on kaggle](https://www.kaggle.com/c/abstraction-and-reasoning-challenge/discussion/220585))
 * Dec | [Dreaming with ARC](https://openreview.net/forum?id=-gjy2V1ko6t) (NeurIPS 2020 Poster)
 * ??? | [Solving Abstract Reasoning Tasks with Grammatical Evolution](https://www.semanticscholar.org/paper/Solving-Abstract-Reasoning-Tasks-with-Grammatical-Fischer-Jakobs/f988edb67d5d7316367e7a2a23a89cb3609dacae)
 
