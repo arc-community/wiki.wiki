@@ -16,6 +16,7 @@
 * Feb | [Abstraction and Analogy-Making in Artificial Intelligence](https://arxiv.org/abs/2102.10717)
 * Mar | [Fast and flexible: Human program induction in abstract reasoning tasks](https://arxiv.org/abs/2103.05823)
 * Apr | [Object-centric Compositional Imagination for Visual Abstract Reasoning](https://openreview.net/forum?id=rCzfIruU5x5)
+* Apr | [PQA: Perceptual Question Answering](https://arxiv.org/abs/2104.03589), Web: [Project Site](https://qugank.github.io/pqa.github.io/)
 * Jun | [A Neurosymbolic Approach to Abstraction and Reasoning](https://dspace.mit.edu/bitstream/handle/1721.1/139305/Alford-salford-meng-eecs-2021-thesis.pdf?sequence=1&isAllowed=y) (S. Alford's master thesis, 2021)
 * Jun | [ensemble of best solutions to the ARC Challenge](https://www.kaggle.com/competitions/abstraction-and-reasoning-challenge/discussion/234352) (discussion)
 * Oct | [Neural-guided, Bidirectional Program Search for Abstraction and Reasoning](https://arxiv.org/abs/2110.11536)
@@ -72,6 +73,7 @@ All generated outputs of the icecuber solution for the training and evaluation s
 
 ### 2021 
 
+* Feb | Video (~92min) [Modular Learning and Reasoning on ARC](https://www.youtube.com/watch?v=wyabkjnadng), Andrzej Banburski and Simon Alford
 * Feb | Video (~23min) [AI Alignment Problem: Mesa-Optimizers and Inner Alignment](https://www.youtube.com/watch?v=bJLcIBixGj8) by Robert Miles -- discussing the paper [Risks from Learned Optimization in Advanced Machine Learning Systems](https://arxiv.org/pdf/1906.01820.pdf)
 
 ### 2022
