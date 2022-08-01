@@ -81,6 +81,7 @@ All generated outputs of the icecuber solution for the training and evaluation s
 ### 2020
 
 * Mar | Video (~40min) about the ARC challenge [The Hardest Kaggle Challenge](https://youtu.be/K5KDZLHsr1o) by Siraj Raval
+* Aug | Lex Fridman Podcast #120 [François Chollet: Measures of Intelligence](https://youtu.be/PUAdj3w3wO4), [ARC related clip](https://youtu.be/jkBCyingDbk)
 * Nov | Video (2h01min) Interview with the 2nd place winner [Alejandro de Miquel - 2nd ARC Kaggle Challenge](https://www.youtube.com/watch?v=W2pBAMoSx6E)
 
 ### 2021 
