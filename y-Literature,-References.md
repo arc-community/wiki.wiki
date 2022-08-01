@@ -6,7 +6,7 @@
 
 ### 2020
  
-* Jun | [DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program](https://arxiv.org/abs/2006.08381) code: [ellisk42/ec](https://github.com/ellisk42/ec)
+* Jun | [DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program](https://www.cs.cornell.edu/~ellisk/documents/dreamcoder_with_supplement.pdf) (PDF including supplementary material), arxiv: [abs](https://arxiv.org/abs/2006.08381), code: [ellisk42/ec](https://github.com/ellisk42/ec)
 * Nov | [Neural Abstract Reasoner](https://arxiv.org/abs/2011.09860), Poster & Video: [DNC-Transformer Hybrid Architecture](https://eucys2021.usal.es/computing-03-2021/), (skepticism: [on github](https://github.com/fchollet/ARC/issues/82), [on kaggle](https://www.kaggle.com/c/abstraction-and-reasoning-challenge/discussion/220585))
 * Dec | [Dreaming with ARC](https://openreview.net/forum?id=-gjy2V1ko6t) (NeurIPS 2020 Poster)
 * ??? | [Solving Abstract Reasoning Tasks with Grammatical Evolution](https://www.semanticscholar.org/paper/Solving-Abstract-Reasoning-Tasks-with-Grammatical-Fischer-Jakobs/f988edb67d5d7316367e7a2a23a89cb3609dacae)
@@ -28,6 +28,9 @@
 * Jun | [Differentiable Finite State Machines - Continuous optimization for discrete control](https://google-research.github.io/self-organising-systems/2022/diff-fsm/)
 
 ## Potentially Relevant Papers
+
+### 2015
+* Oct | [FlashMeta: A Framework for Inductive Program Synthesis](https://alexpolozov.com/papers/oopsla2015-flashmeta.pdf)
 
 ### 2021
 
@@ -71,6 +74,9 @@ All generated outputs of the icecuber solution for the training and evaluation s
 
 ### 2016
 * Oct | DeepMind Blog [Differentiable neural computers](https://www.deepmind.com/blog/differentiable-neural-computers) (DNC)
+
+### 2018
+MIT Course [Introduction to Program Synthesis](https://people.csail.mit.edu/asolar/SynthesisCourse/index.htm) by Armando Solar-Lezama
 
 ### 2020
 
