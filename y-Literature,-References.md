@@ -25,7 +25,11 @@
 
 ### 2022
 
+* Jan | [Deep Learning Methods for Abstract Visual Reasoning: A Survey on Raven's Progressive Matrices](https://arxiv.org/abs/2201.12382)
+* Feb | [A Review of Emerging Research Directions in Abstract Visual Reasoning](https://arxiv.org/abs/2202.10284)
+* Feb | [Object-centric Compositional Imagination for Visual Abstract Reasoning](https://openreview.net/forum?id=rCzfIruU5x5)
 * Jun | [Differentiable Finite State Machines - Continuous optimization for discrete control](https://google-research.github.io/self-organising-systems/2022/diff-fsm/)
+
 
 ## Potentially Relevant Papers
 
