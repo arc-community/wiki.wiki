@@ -29,7 +29,7 @@
 * Feb | [A Review of Emerging Research Directions in Abstract Visual Reasoning](https://arxiv.org/abs/2202.10284)
 * Feb | [Object-centric Compositional Imagination for Visual Abstract Reasoning](https://openreview.net/forum?id=rCzfIruU5x5)
 * Jun | [Differentiable Finite State Machines - Continuous optimization for discrete control](https://google-research.github.io/self-organising-systems/2022/diff-fsm/)
-
+* Oct | ARGA: [Graphs, Constraints, and Search for the Abstraction and Reasoning Corpus](https://arxiv.org/abs/2210.09880)
 
 ## Potentially Relevant Papers
 
